@@ -5,9 +5,9 @@
 
 ## 💻 Sobre mim
 
-- 🎯 Profissional em transição para Quality Assurance (QA), com experiência em suporte técnico, organização de processos e gestão de relatórios.
+- 🎯 Profissional na área Quality Assurance (QA), com experiência em suporte técnico, organização de processos e gestão de relatórios.
 - 🧩 Conhecimentos em testes manuais, regressivos e exploratórios, com foco em criação e execução de casos de teste e registro de bugs.
-- 📚 Atualmente cursando Desenvolvimento de Sistemas e me aprimorando em QA pela Alura, desenvolvendo habilidades em Cypress, Postman e SQL.
+- 📚 Atualmente cursando Desenvolvimento de Sistemas e me aprimorando em QA pela DIO e 4ALL Test, desenvolvendo habilidades em Cypress, Postman e SQL.
 - 🐞 Prática em simulações de bug tracking e testes de API, aplicando metodologias ágeis (Scrum/Kanban).
 - 🔍 Visão de qualidade ponta a ponta, desde a execução até a rastreabilidade dos resultados.
 - 🧪 Experiência acadêmica com automação básica de testes e documentação de cenários de validação.
